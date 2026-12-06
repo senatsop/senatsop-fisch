@@ -1,0 +1,14 @@
+# Runtime & unpacked / build artifacts
+unpacked/
+unpack_nuitka.py
+dist/
+build/
+*.spec
+Config.dat
+graphify-out/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
